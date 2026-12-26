@@ -1,0 +1,93 @@
+[
+  {
+    "id": "human",
+    "name": "Human",
+    "lifespan": [68, 86],
+    "language": "Common Vael",
+    "customs": "Keeps family ledgers, celebrates harvest compacts, values adaptability and enterprise.",
+    "strengths": ["Fast career learning", "Broad social acceptance", "Balanced vitality"],
+    "prejudices": { "human": 0, "elf": -5, "dwarf": 0, "beastfolk": -10, "tidefolk": 0, "emberborn": -5, "mixed": -2 },
+    "skinTones": ["#f2d1b3", "#e0b18a", "#c68b59", "#8d5524", "#5c381f"],
+    "hairColors": ["#2c221e", "#5a3825", "#8c5b30", "#c9974c", "#7d2e24"],
+    "accentColor": "#d9a441",
+    "statBonus": { "str": 1, "int": 1, "cha": 2, "end": 1, "agi": 1 }
+  },
+  {
+    "id": "elf",
+    "name": "Elf",
+    "lifespan": [140, 195],
+    "language": "Sylvan Melodic",
+    "customs": "Speaks softly around living wood, records memories in woven ribbons rather than ink.",
+    "strengths": ["Long lifespan", "High intellect and Thread sensitivity", "Strong alchemy & healing"],
+    "prejudices": { "human": -10, "elf": 10, "dwarf": -15, "beastfolk": 0, "tidefolk": 5, "emberborn": -5, "mixed": -8 },
+    "skinTones": ["#f5e1d2", "#e8cab4", "#d9c2b0", "#b89f8d"],
+    "hairColors": ["#f2e6c2", "#c8b896", "#3d5e3d", "#2c3e4f", "#8a7056"],
+    "accentColor": "#72c997",
+    "statBonus": { "str": 0, "int": 3, "cha": 1, "end": 0, "agi": 2 }
+  },
+  {
+    "id": "dwarf",
+    "name": "Dwarf",
+    "lifespan": [110, 150],
+    "language": "Khazric Stone-Tongue",
+    "customs": "Binds oaths by anvil-strike, honors clan debts across generations, prizes craft mastery.",
+    "strengths": ["High endurance", "Resists injury & cold", "Superior smithing & mining"],
+    "prejudices": { "human": 0, "elf": -15, "dwarf": 12, "beastfolk": 0, "tidefolk": -5, "emberborn": 5, "mixed": -4 },
+    "skinTones": ["#e6be9a", "#d4a27d", "#b57c55", "#946142"],
+    "hairColors": ["#a64b2a", "#5c3317", "#2b211d", "#736b66", "#c47d3b"],
+    "accentColor": "#e08743",
+    "statBonus": { "str": 2, "int": 1, "cha": 0, "end": 3, "agi": 0 }
+  },
+  {
+    "id": "beastfolk",
+    "name": "Beastfolk",
+    "lifespan": [58, 76],
+    "language": "Hearth-Howl",
+    "customs": "Shares warmth and meat freely in winter, respects courage and honest scent over noble titles.",
+    "strengths": ["Sharp agility & senses", "Thrives in wilds & hunts", "Strong loyalty"],
+    "prejudices": { "human": -10, "elf": 0, "dwarf": 5, "beastfolk": 12, "tidefolk": 0, "emberborn": 0, "mixed": -5 },
+    "skinTones": ["#9e8570", "#7d6859", "#c9b5a3", "#5e5047"],
+    "hairColors": ["#3d352e", "#e8e3dc", "#8c5c32", "#4c5459"],
+    "accentColor": "#7ecbe6",
+    "statBonus": { "str": 2, "int": 0, "cha": 0, "end": 2, "agi": 2 }
+  },
+  {
+    "id": "tidefolk",
+    "name": "Tidefolk",
+    "lifespan": [85, 118],
+    "language": "Brine-Cant",
+    "customs": "Marks birthdays by moon tides, floats candles for the departed, distrusts landlocked monarchs.",
+    "strengths": ["Sea travel mastery", "Calm under stress", "Natural fishing & trade"],
+    "prejudices": { "human": -5, "elf": 5, "dwarf": -5, "beastfolk": 0, "tidefolk": 10, "emberborn": -10, "mixed": -3 },
+    "skinTones": ["#9dc2c9", "#7ea8b0", "#628d96", "#c2d4d6"],
+    "hairColors": ["#1c3c4f", "#2f6b70", "#72b0ad", "#1a2833"],
+    "accentColor": "#5ad4d4",
+    "statBonus": { "str": 0, "int": 2, "cha": 2, "end": 1, "agi": 1 }
+  },
+  {
+    "id": "emberborn",
+    "name": "Emberborn",
+    "lifespan": [90, 128],
+    "language": "Cinder High-Speech",
+    "customs": "Measures honor in hospitality and shade, shapes glass relics to hold family stories.",
+    "strengths": ["Resists heat & plague", "Strong fire/ash Threads", "Commanding presence"],
+    "prejudices": { "human": -5, "elf": -5, "dwarf": 5, "beastfolk": 0, "tidefolk": -10, "emberborn": 10, "mixed": -6 },
+    "skinTones": ["#8f4f3c", "#6e382b", "#a66444", "#4f2c24"],
+    "hairColors": ["#d96a2b", "#261c1a", "#e8a43f", "#8a2929"],
+    "accentColor": "#f28e3d",
+    "statBonus": { "str": 2, "int": 1, "cha": 1, "end": 2, "agi": 0 }
+  },
+  {
+    "id": "mixed",
+    "name": "Mixed Heritage",
+    "lifespan": [82, 120],
+    "language": "Dual-Tongue",
+    "customs": "Carries traditions from two peoples, often serving as envoys, healers, or peacemakers.",
+    "strengths": ["Blended stat bonuses", "Rare Thread mutation chance", "Bridges rival cultures"],
+    "prejudices": { "human": -3, "elf": -5, "dwarf": -3, "beastfolk": 2, "tidefolk": 2, "emberborn": 0, "mixed": 10 },
+    "skinTones": ["#d9ae89", "#b88260", "#a69c92", "#9e8580", "#c99b7a"],
+    "hairColors": ["#3a2e28", "#734632", "#4b5c54", "#8c6d46", "#292c38"],
+    "accentColor": "#c394f5",
+    "statBonus": { "str": 1, "int": 1, "cha": 1, "end": 1, "agi": 2 }
+  }
+]

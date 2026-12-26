@@ -1,0 +1,6 @@
+{
+  "name": "Threads of Aevum",
+  "description": "A 32-bit pixel-art 2D life-simulation RPG spanning 8 regions, 340+ simulated NPCs, 25 careers, family lineages, Threads, turn-based combat, and a 5-act story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

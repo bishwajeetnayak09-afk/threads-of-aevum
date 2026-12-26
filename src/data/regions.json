@@ -1,0 +1,414 @@
+[
+  {
+    "id": "heartland",
+    "name": "Heartland",
+    "subtitle": "Golden Valleys & First Hearths",
+    "ruler": "Reeve Maren Aldridge",
+    "primaryRace": "human",
+    "mapX": 47,
+    "mapY": 51,
+    "seaAccess": false,
+    "palette": {
+      "ground": "#5c7a3b",
+      "groundAlt": "#4d6830",
+      "path": "#b39562",
+      "water": "#36688a",
+      "wall": "#7d6852",
+      "roof": "#8f4432",
+      "accent": "#d9a441",
+      "foliage": "#395e2c",
+      "ambient": "#fff1cc"
+    },
+    "musicMood": "pastoral",
+    "towns": ["Millbrook", "Oatvale", "Loomcross"],
+    "landmarks": [
+      { "id": "hl_clinic", "name": "Hearthside Clinic", "kind": "clinic", "tx": 15, "ty": 13 },
+      { "id": "hl_market", "name": "Millbrook Market", "kind": "market", "tx": 22, "ty": 16 },
+      { "id": "hl_forge", "name": "Alder's Smithy", "kind": "forge", "tx": 29, "ty": 13 },
+      { "id": "hl_inn", "name": "The Golden Sheaf Inn", "kind": "inn", "tx": 18, "ty": 21 },
+      { "id": "hl_shrine", "name": "Broken Sky Shrine", "kind": "shrine", "tx": 24, "ty": 9 },
+      { "id": "hl_farm", "name": "Southfield Granary", "kind": "farm", "tx": 12, "ty": 23 },
+      { "id": "hl_guild", "name": "Reeve's Hall", "kind": "court", "tx": 31, "ty": 20 }
+    ],
+    "resources": ["Wheat", "River Trout", "Oak Timber", "Wild Herbs", "Clay", "Honey"],
+    "monsters": ["field_stalker", "grain_wisp", "briar_boar", "dusk_fox", "thread_moth"],
+    "laws": [
+      "Tithe 10% of harvest to the granary before Winter.",
+      "No blade drawn inside the Millbrook square.",
+      "Every unwoven child must be recorded at the Shrine."
+    ],
+    "foods": ["Warm Oat Loaf", "Honeyed Trout", "Herb Broth"],
+    "festival": { "name": "Harvest Loom Day", "season": "Autumn", "day": 14, "description": "Lanterns of woven gold hang across Millbrook to thank the sky for sparing the fields." },
+    "economy": { "baseTaxRate": 0.08, "demand": ["Iron Ore", "Silk", "Spices"], "supply": ["Wheat", "Wild Herbs", "Oak Timber"] },
+    "secrets": [
+      "A buried brass loom rests beneath the Broken Sky Shrine.",
+      "Reeve Maren hides birth ledgers from the night the sky cracked."
+    ],
+    "connections": [
+      { "to": "varos", "days": 2 },
+      { "to": "sylwood", "days": 3 },
+      { "to": "karn_peaks", "days": 3 },
+      { "to": "ashen_wastes", "days": 4 },
+      { "to": "pearl_coast", "days": 3 }
+    ],
+    "weatherWeights": { "Clear": 5, "Overcast": 3, "Rain": 2, "Threadfall": 1 }
+  },
+  {
+    "id": "varos",
+    "name": "Varos",
+    "subtitle": "Royal Capital of Spire & Ledger",
+    "ruler": "Queen Aurelia Valen",
+    "primaryRace": "human",
+    "mapX": 30,
+    "mapY": 31,
+    "seaAccess": true,
+    "palette": {
+      "ground": "#6e7378",
+      "groundAlt": "#5d6268",
+      "path": "#9c9484",
+      "water": "#2b526e",
+      "wall": "#b8ad99",
+      "roof": "#3a5170",
+      "accent": "#e0b354",
+      "foliage": "#3e5c3e",
+      "ambient": "#d6e2ff"
+    },
+    "musicMood": "regal",
+    "towns": ["High Spire", "Copper Market", "The Soot Ward", "Grand Academy"],
+    "landmarks": [
+      { "id": "vr_clinic", "name": "Royal Infirmarium", "kind": "clinic", "tx": 15, "ty": 14 },
+      { "id": "vr_market", "name": "Copper Bazaar", "kind": "market", "tx": 22, "ty": 16 },
+      { "id": "vr_court", "name": "Palace of Threads", "kind": "court", "tx": 22, "ty": 9 },
+      { "id": "vr_guild", "name": "Grand Academy", "kind": "guild", "tx": 30, "ty": 13 },
+      { "id": "vr_inn", "name": "Velvet Anchor Tavern", "kind": "inn", "tx": 17, "ty": 22 },
+      { "id": "vr_dock", "name": "Royal Quay", "kind": "dock", "tx": 10, "ty": 18 },
+      { "id": "vr_forge", "name": "Crown Armory", "kind": "forge", "tx": 30, "ty": 22 }
+    ],
+    "resources": ["Fine Cloth", "Ink & Parchment", "Spiced Wine", "Cut Stone", "Silver Coin"],
+    "monsters": ["gutter_rat", "cutpurse_shade", "clockwork_hound", "rift_leech"],
+    "laws": [
+      "Unlicensed Thread weaving carries a fine of 80 gold.",
+      "Crown curfew tolls in the Soot Ward after midnight.",
+      "Foreign vessels pay harbor duty at the Royal Quay."
+    ],
+    "foods": ["Saffron Tart", "Roast Pheasant", "Capital Pastry"],
+    "festival": { "name": "Gilded Spire Gala", "season": "Summer", "day": 18, "description": "Nobles and scholars display illuminated Thread banners above the palace walls." },
+    "economy": { "baseTaxRate": 0.14, "demand": ["Wheat", "Moonbark", "Starsteel"], "supply": ["Fine Cloth", "Ink & Parchment", "Silver Coin"] },
+    "secrets": [
+      "Beneath the Academy sits a sealed archive detailing the First Snapping.",
+      "Queen Aurelia secretly pays healers to search for a Threadless child."
+    ],
+    "connections": [
+      { "to": "heartland", "days": 2 },
+      { "to": "pearl_coast", "days": 2, "requiresBoat": true },
+      { "to": "karn_peaks", "days": 3 },
+      { "to": "frostmarch", "days": 5, "requiresBoat": true }
+    ],
+    "weatherWeights": { "Clear": 4, "Overcast": 4, "Rain": 3, "Storm": 1, "Threadfall": 1 }
+  },
+  {
+    "id": "sylwood",
+    "name": "Sylwood",
+    "subtitle": "Canopy of Eternal Bark",
+    "ruler": "Arch-Warden Thaelen Silversong",
+    "primaryRace": "elf",
+    "mapX": 82,
+    "mapY": 44,
+    "seaAccess": false,
+    "palette": {
+      "ground": "#2f593b",
+      "groundAlt": "#264a31",
+      "path": "#7c6b4d",
+      "water": "#2b6e68",
+      "wall": "#5b4834",
+      "roof": "#2c6b4e",
+      "accent": "#9be3b1",
+      "foliage": "#1f472e",
+      "ambient": "#b8ffd4"
+    },
+    "musicMood": "sylvan",
+    "towns": ["Boughhaven", "Dewspire", "Moss Crossing"],
+    "landmarks": [
+      { "id": "sy_shrine", "name": "Heartroot Tree", "kind": "shrine", "tx": 22, "ty": 10 },
+      { "id": "sy_clinic", "name": "Verdant Apothecary", "kind": "clinic", "tx": 15, "ty": 15 },
+      { "id": "sy_market", "name": "Amberleaf Exchange", "kind": "market", "tx": 23, "ty": 18 },
+      { "id": "sy_inn", "name": "Hollow Lantern Lodge", "kind": "inn", "tx": 17, "ty": 22 },
+      { "id": "sy_guild", "name": "Warden's Conclave", "kind": "guild", "tx": 30, "ty": 15 },
+      { "id": "sy_ruin", "name": "Mossveil Arch", "kind": "ruin", "tx": 31, "ty": 23 }
+    ],
+    "resources": ["Moonbark", "Sylvan Herbs", "Emerald Berries", "Spirit Silk", "Glow Moss"],
+    "monsters": ["thorn_wolf", "sporesprite", "canopy_stalker", "hollow_stag"],
+    "laws": [
+      "No living tree may be felled without a song of permission.",
+      "Iron tools must be wrapped in linen near the Heartroot.",
+      "Outsiders remain on lantern paths after sundown."
+    ],
+    "foods": ["Sylvan Berry Cake", "Dewleaf Tea", "Pine-Nut Flatbread"],
+    "festival": { "name": "Chorus of Sap", "season": "Spring", "day": 10, "description": "Elves weave living blossoms into bridges as luminous spores rise from the moss." },
+    "economy": { "baseTaxRate": 0.06, "demand": ["Oak Timber", "Amber Glass", "Pearl Salt"], "supply": ["Moonbark", "Sylvan Herbs", "Spirit Silk"] },
+    "secrets": [
+      "The oldest ring of the Heartroot records a sky without cracks.",
+      "Three wardens vanished near Mossveil Arch after hearing their own voices."
+    ],
+    "connections": [
+      { "to": "heartland", "days": 3 },
+      { "to": "karn_peaks", "days": 3 },
+      { "to": "hollow_deep", "days": 3 }
+    ],
+    "weatherWeights": { "Clear": 3, "Overcast": 3, "Rain": 4, "Threadfall": 2 }
+  },
+  {
+    "id": "karn_peaks",
+    "name": "Karn Peaks",
+    "subtitle": "Anvil Mountains & Deep Vaults",
+    "ruler": "High Thane Borin Ironmantle",
+    "primaryRace": "dwarf",
+    "mapX": 56,
+    "mapY": 24,
+    "seaAccess": false,
+    "palette": {
+      "ground": "#5c5957",
+      "groundAlt": "#4d4a48",
+      "path": "#7c7369",
+      "water": "#36566e",
+      "wall": "#3d3836",
+      "roof": "#91532a",
+      "accent": "#e88a3c",
+      "foliage": "#495749",
+      "ambient": "#ffd1a8"
+    },
+    "musicMood": "forge",
+    "towns": ["Khaz-Voren", "Cinderledge", "Deepvein"],
+    "landmarks": [
+      { "id": "kp_forge", "name": "The Great Anvil", "kind": "forge", "tx": 22, "ty": 13 },
+      { "id": "kp_market", "name": "Brass Hall Market", "kind": "market", "tx": 16, "ty": 18 },
+      { "id": "kp_inn", "name": "Hammer & Ale", "kind": "inn", "tx": 28, "ty": 18 },
+      { "id": "kp_clinic", "name": "Stoneblood Ward", "kind": "clinic", "tx": 14, "ty": 12 },
+      { "id": "kp_court", "name": "Thane's Bastion", "kind": "court", "tx": 30, "ty": 12 },
+      { "id": "kp_ruin", "name": "Deepvein Shaft", "kind": "ruin", "tx": 23, "ty": 24 }
+    ],
+    "resources": ["Iron Ore", "Starsteel", "Coal", "Ruby Shard", "Cut Stone"],
+    "monsters": ["slag_beetle", "cave_troll", "ash_gargoyle", "iron_golem"],
+    "laws": [
+      "Debt to a smith is debt to the clan.",
+      "Every miner logs their Thread pulse before entering Shaft 4.",
+      "Spoils from sealed tunnels belong half to the Bastion."
+    ],
+    "foods": ["Stonebaked Meat Pie", "Dark Barley Ale", "Mushroom Skillet"],
+    "festival": { "name": "Night of Sparks", "season": "Winter", "day": 21, "description": "Every forge pours molten brass together to warm the halls through longest night." },
+    "economy": { "baseTaxRate": 0.1, "demand": ["Wheat", "River Trout", "Dewleaf Tea"], "supply": ["Iron Ore", "Starsteel", "Ruby Shard"] },
+    "secrets": [
+      "A horizontal Thread-cable runs straight beneath the mountains into Hollow Deep.",
+      "The miners unearthed a bell made of silent silver."
+    ],
+    "connections": [
+      { "to": "heartland", "days": 3 },
+      { "to": "varos", "days": 3 },
+      { "to": "sylwood", "days": 3 },
+      { "to": "frostmarch", "days": 3 }
+    ],
+    "weatherWeights": { "Clear": 3, "Overcast": 4, "Snow": 3, "Storm": 2 }
+  },
+  {
+    "id": "ashen_wastes",
+    "name": "Ashen Wastes",
+    "subtitle": "Shattered Dunes & Ember Citadels",
+    "ruler": "Archon Zariel Cinderveil",
+    "primaryRace": "emberborn",
+    "mapX": 58,
+    "mapY": 80,
+    "seaAccess": true,
+    "palette": {
+      "ground": "#9e6b3b",
+      "groundAlt": "#8a5a30",
+      "path": "#c4945e",
+      "water": "#33616b",
+      "wall": "#5c3b2c",
+      "roof": "#b8442a",
+      "accent": "#ff9e42",
+      "foliage": "#5a6332",
+      "ambient": "#ffdfb0"
+    },
+    "musicMood": "desert",
+    "towns": ["Solis Oasis", "Glassmarket", "Red Dune"],
+    "landmarks": [
+      { "id": "aw_market", "name": "Glassmarket Pavilion", "kind": "market", "tx": 22, "ty": 15 },
+      { "id": "aw_forge", "name": "Sun-Kiln Foundry", "kind": "forge", "tx": 30, "ty": 14 },
+      { "id": "aw_clinic", "name": "Oasis Cooling House", "kind": "clinic", "tx": 14, "ty": 16 },
+      { "id": "aw_inn", "name": "Embercup Caravanserai", "kind": "inn", "tx": 19, "ty": 22 },
+      { "id": "aw_shrine", "name": "Cinder Obelisk", "kind": "shrine", "tx": 28, "ty": 22 },
+      { "id": "aw_dock", "name": "Salt Basin Pier", "kind": "dock", "tx": 10, "ty": 20 }
+    ],
+    "resources": ["Amber Glass", "Spices", "Fire Opal", "Brimstone", "Date Fruit"],
+    "monsters": ["dune_scorpion", "cinder_drake", "mirage_jackal", "glass_wyrm"],
+    "laws": [
+      "Water may never be hoarded or taxed above one copper.",
+      "Duels over honor end at first ash-draw.",
+      "Caravans carry two lamps during sandstorms."
+    ],
+    "foods": ["Spiced Fig Flatbread", "Ember Stew", "Mint Oasis Tea"],
+    "festival": { "name": "Rising Ember Week", "season": "Summer", "day": 7, "description": "Glassblowers craft lantern globes representing departed ancestors." },
+    "economy": { "baseTaxRate": 0.09, "demand": ["Frost Pelt", "Oak Timber", "Fresh Water"], "supply": ["Amber Glass", "Spices", "Fire Opal"] },
+    "secrets": [
+      "The Cinder Obelisk hums whenever someone nearby speaks the name of the cracked sky.",
+      "Glass veins beneath the dunes are fused Threads from an ancient war."
+    ],
+    "connections": [
+      { "to": "heartland", "days": 4 },
+      { "to": "pearl_coast", "days": 3, "requiresBoat": true },
+      { "to": "hollow_deep", "days": 3 }
+    ],
+    "weatherWeights": { "Clear": 6, "Sandstorm": 3, "Threadfall": 1 }
+  },
+  {
+    "id": "pearl_coast",
+    "name": "Pearl Coast",
+    "subtitle": "Salt Ports & Whispering Isles",
+    "ruler": "Admiral Nereia Tidecaller",
+    "primaryRace": "tidefolk",
+    "mapX": 27,
+    "mapY": 66,
+    "seaAccess": true,
+    "palette": {
+      "ground": "#4e8a7d",
+      "groundAlt": "#40756a",
+      "path": "#c7b28a",
+      "water": "#1e6685",
+      "wall": "#9eaeb5",
+      "roof": "#2c6c8a",
+      "accent": "#6ce0e0",
+      "foliage": "#316e49",
+      "ambient": "#ccf7ff"
+    },
+    "musicMood": "maritime",
+    "towns": ["Coralport", "Gull's Reach", "Lowtide Atoll"],
+    "landmarks": [
+      { "id": "pc_dock", "name": "Lantern Wharf", "kind": "dock", "tx": 12, "ty": 18 },
+      { "id": "pc_market", "name": "Salt & Pearl Market", "kind": "market", "tx": 22, "ty": 15 },
+      { "id": "pc_clinic", "name": "Brine Infirmary", "kind": "clinic", "tx": 29, "ty": 13 },
+      { "id": "pc_inn", "name": "The Drunken Gull", "kind": "inn", "tx": 20, "ty": 22 },
+      { "id": "pc_shrine", "name": "Tideglass Chapel", "kind": "shrine", "tx": 29, "ty": 21 },
+      { "id": "pc_guild", "name": "Navigators' Guild", "kind": "guild", "tx": 15, "ty": 12 }
+    ],
+    "resources": ["Pearl Salt", "Coral Pearl", "Sea Kelp", "Deepfish", "Driftwood"],
+    "monsters": ["reef_crab", "siren_eel", "salt_ghoul", "tempest_ray"],
+    "laws": [
+      "What the tide takes, the harbor shares.",
+      "Unmarked smuggling skiffs are impounded at sight.",
+      "Every vessel logs the compass drift near the Isles."
+    ],
+    "foods": ["Grilled Kelp Bass", "Sea-Salted Chowder", "Citrus Fig Tart"],
+    "festival": { "name": "Driftlight Tide", "season": "Autumn", "day": 6, "description": "Thousands of shell candles float out to sea to guide wandering spirits home." },
+    "economy": { "baseTaxRate": 0.07, "demand": ["Starsteel", "Spices", "Sylvan Herbs"], "supply": ["Pearl Salt", "Coral Pearl", "Deepfish"] },
+    "secrets": [
+      "Sunken brass pylons stretch west toward an uncharted reef.",
+      "Tidefolk elders can hear snapped Threads echo underwater."
+    ],
+    "connections": [
+      { "to": "heartland", "days": 3 },
+      { "to": "varos", "days": 2, "requiresBoat": true },
+      { "to": "ashen_wastes", "days": 3, "requiresBoat": true }
+    ],
+    "weatherWeights": { "Clear": 3, "Overcast": 3, "Rain": 3, "Storm": 3 }
+  },
+  {
+    "id": "frostmarch",
+    "name": "Frostmarch",
+    "subtitle": "Snowlands of the Long Hunt",
+    "ruler": "Jarl Korra Whiteclaw",
+    "primaryRace": "beastfolk",
+    "mapX": 76,
+    "mapY": 12,
+    "seaAccess": true,
+    "palette": {
+      "ground": "#9db1bd",
+      "groundAlt": "#8a9fab",
+      "path": "#6d767d",
+      "water": "#335870",
+      "wall": "#574a42",
+      "roof": "#425973",
+      "accent": "#8ae0ff",
+      "foliage": "#3b5954",
+      "ambient": "#e3f5ff"
+    },
+    "musicMood": "frost",
+    "towns": ["Hearthfang", "Icewatch", "Pinecradle"],
+    "landmarks": [
+      { "id": "fm_inn", "name": "Great Wolf Meadhall", "kind": "inn", "tx": 21, "ty": 16 },
+      { "id": "fm_market", "name": "Tusk & Pelt Square", "kind": "market", "tx": 15, "ty": 21 },
+      { "id": "fm_clinic", "name": "Warmblood Hut", "kind": "clinic", "tx": 28, "ty": 14 },
+      { "id": "fm_forge", "name": "Bone & Iron Works", "kind": "forge", "tx": 29, "ty": 21 },
+      { "id": "fm_shrine", "name": "Aurora Stones", "kind": "shrine", "tx": 22, "ty": 9 },
+      { "id": "fm_dock", "name": "Glacier Landing", "kind": "dock", "tx": 11, "ty": 14 }
+    ],
+    "resources": ["Frost Pelt", "Pine Resin", "Glacier Ice", "Elk Venison", "Bone Ivory"],
+    "monsters": ["ice_wolf", "frost_tusk", "aurora_wisp", "pale_yeti"],
+    "laws": [
+      "Share your fire with any traveler in a whiteout.",
+      "Waste no part of a slain beast.",
+      "Challenges to the Jarl must be witnessed under the Aurora."
+    ],
+    "foods": ["Smoked Venison Stew", "Spiced Honey Mead", "Hearth Bannock"],
+    "festival": { "name": "First Snow Hunt", "season": "Winter", "day": 5, "description": "Packs gather around blazing pine bonfires to share songs of survival." },
+    "economy": { "baseTaxRate": 0.05, "demand": ["Spices", "Wheat", "Fire Opal"], "supply": ["Frost Pelt", "Pine Resin", "Bone Ivory"] },
+    "secrets": [
+      "The Aurora Stones are aligned precisely with the crack in the sky.",
+      "Jarl Korra tracks a wolf whose footprints never melt."
+    ],
+    "connections": [
+      { "to": "karn_peaks", "days": 3 },
+      { "to": "varos", "days": 5, "requiresBoat": true }
+    ],
+    "weatherWeights": { "Clear": 2, "Overcast": 3, "Snow": 5, "Storm": 2 }
+  },
+  {
+    "id": "hollow_deep",
+    "name": "Hollow Deep",
+    "subtitle": "Sunken Ruins & The Severed Loom",
+    "ruler": "None — Contested Conclave",
+    "primaryRace": "mixed",
+    "mapX": 82,
+    "mapY": 78,
+    "seaAccess": false,
+    "palette": {
+      "ground": "#3a3742",
+      "groundAlt": "#2f2c36",
+      "path": "#595463",
+      "water": "#2d3b4d",
+      "wall": "#474252",
+      "roof": "#2d2838",
+      "accent": "#c896ff",
+      "foliage": "#3b474d",
+      "ambient": "#d6ccff"
+    },
+    "musicMood": "ruins",
+    "towns": ["Rift Camp", "Archive Gate", "The Silent Vault"],
+    "landmarks": [
+      { "id": "hd_inn", "name": "Lantern Watch Camp", "kind": "inn", "tx": 16, "ty": 19 },
+      { "id": "hd_market", "name": "Relic Broker Tent", "kind": "market", "tx": 23, "ty": 21 },
+      { "id": "hd_clinic", "name": "Field Triage Tent", "kind": "clinic", "tx": 14, "ty": 13 },
+      { "id": "hd_shrine", "name": "The Severed Loom", "kind": "shrine", "tx": 23, "ty": 9 },
+      { "id": "hd_ruin", "name": "Vault of Echoes", "kind": "ruin", "tx": 31, "ty": 14 },
+      { "id": "hd_guild", "name": "Seeker's Outpost", "kind": "guild", "tx": 29, "ty": 21 }
+    ],
+    "resources": ["Echo Shard", "Void Thread", "Relic Brass", "Abyss Moss"],
+    "monsters": ["hollow_husk", "thread_reaver", "echo_knight", "rift_horror"],
+    "laws": [
+      "Never touch an unspooled Thread bare-handed.",
+      "Every expedition signs out with the Lantern Watch.",
+      "Report any sky-tremors immediately."
+    ],
+    "foods": ["Traveler Ration", "Bitter Moss Tea", "Salted Jerky"],
+    "festival": { "name": "Vigil of Quiet", "season": "Spring", "day": 25, "description": "Expeditions extinguish lanterns for an hour to listen for the Loom's heartbeat." },
+    "economy": { "baseTaxRate": 0.0, "demand": ["Medicine", "Wheat", "Oak Timber"], "supply": ["Echo Shard", "Void Thread", "Relic Brass"] },
+    "secrets": [
+      "The Severed Loom waits for someone without a Thread of their own.",
+      "Snapping Threads flow downward here like invisible rivers."
+    ],
+    "connections": [
+      { "to": "sylwood", "days": 3 },
+      { "to": "ashen_wastes", "days": 3 }
+    ],
+    "weatherWeights": { "Overcast": 5, "Storm": 2, "Threadfall": 5 }
+  }
+]

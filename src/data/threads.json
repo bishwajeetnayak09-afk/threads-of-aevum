@@ -1,0 +1,46 @@
+{
+  "elements": [
+    { "id": "Solar", "color": "#f5b841", "effect": "Burns & illuminates cracked Threads", "strongAgainst": "Frost" },
+    { "id": "Tide", "color": "#4dc2d9", "effect": "Cleanses toxins & restores flow", "strongAgainst": "Ash" },
+    { "id": "Briar", "color": "#5cb86b", "effect": "Entangles foes & regenerates life", "strongAgainst": "Stone" },
+    { "id": "Ash", "color": "#e06d38", "effect": "Scorches armor & weakens resolve", "strongAgainst": "Briar" },
+    { "id": "Stone", "color": "#9ca0a8", "effect": "Fortifies stance & staggers giants", "strongAgainst": "Echo" },
+    { "id": "Frost", "color": "#8ee0ff", "effect": "Slows turn order & chills blades", "strongAgainst": "Tide" },
+    { "id": "Echo", "color": "#c394f5", "effect": "Mirrors power & reads hidden memories", "strongAgainst": "Null" },
+    { "id": "Null", "color": "#d9d4c7", "effect": "Silent Threadless resonance — disrupts all other Threads", "strongAgainst": "Solar" }
+  ],
+  "styles": [
+    { "id": "Weave", "bonus": "Balanced damage & control", "powerMult": 1.0 },
+    { "id": "Blade", "bonus": "High single-target strike", "powerMult": 1.35 },
+    { "id": "Aegis", "bonus": "Shields vitality & counters", "powerMult": 0.75 },
+    { "id": "Pulse", "bonus": "Breaks enemy guard & status", "powerMult": 1.15 },
+    { "id": "Bind", "bonus": "Pins enemies for 2 turns", "powerMult": 0.9 },
+    { "id": "Mend", "bonus": "Heals self and companion", "powerMult": 0.85 }
+  ],
+  "costs": [
+    { "id": "Stamina", "desc": "Costs 8 fatigue per weave" },
+    { "id": "Vitality", "desc": "Costs 6 HP for +20% power" },
+    { "id": "Memory", "desc": "Risks subtle stress for +25% crit" },
+    { "id": "Gold", "desc": "Consumes 5 gold dust for clean casts" },
+    { "id": "Stress", "desc": "Raises stress by 8 for zero HP/fatigue cost" }
+  ],
+  "growthNodes": [
+    { "id": "knot_1", "name": "First Resonance", "tier": 1, "cost": 1, "bonus": "+15% Thread power" },
+    { "id": "knot_2", "name": "Steady Loom", "tier": 1, "cost": 1, "bonus": "-25% Thread casting cost" },
+    { "id": "knot_3", "name": "Empathy String", "tier": 1, "cost": 1, "bonus": "+12% Talk & Intimidate success" },
+    { "id": "knot_4", "name": "Forked Spindle", "tier": 2, "cost": 2, "bonus": "Bonus elemental status turn", "requires": "knot_1" },
+    { "id": "knot_5", "name": "Suture Reflex", "tier": 2, "cost": 2, "bonus": "Restore 10% HP when weaving", "requires": "knot_2" },
+    { "id": "knot_6", "name": "Silent Reading", "tier": 2, "cost": 2, "bonus": "Reveal NPC secrets faster", "requires": "knot_3" },
+    { "id": "knot_7", "name": "Skybreaker Knot", "tier": 3, "cost": 3, "bonus": "+40% damage against bosses & rifts", "requires": "knot_4" },
+    { "id": "knot_8", "name": "Unbreakable Cord", "tier": 3, "cost": 3, "bonus": "Survive one fatal blow per combat", "requires": "knot_5" },
+    { "id": "knot_9", "name": "Chorus of Zero", "tier": 3, "cost": 3, "bonus": "Unlocks rare dual-element combinations", "requires": "knot_6" }
+  ],
+  "mutations": [
+    { "id": "gilded_silence", "name": "Gilded Silence", "combo": ["Null", "Mend"], "effect": "Silences snapping spasms and heals 20% extra HP." },
+    { "id": "glass_tempest", "name": "Glass Tempest", "combo": ["Ash", "Blade"], "effect": "Shreds enemy defense permanently for the battle." },
+    { "id": "aurora_weave", "name": "Aurora Weave", "combo": ["Frost", "Weave"], "effect": "Refreshes companion HP and freezes swift foes." },
+    { "id": "living_thorn", "name": "Living Thorn", "combo": ["Briar", "Bind"], "effect": "Drains HP each turn while the foe stays bound." },
+    { "id": "sun_echo", "name": "Sun-Echo", "combo": ["Solar", "Echo"], "effect": "Deals a second golden strike at half strength." },
+    { "id": "tidal_aegis", "name": "Tidal Aegis", "combo": ["Tide", "Aegis"], "effect": "Clears all negative statuses when guarding." }
+  ]
+}
